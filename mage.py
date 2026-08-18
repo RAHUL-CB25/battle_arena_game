@@ -1,5 +1,5 @@
 from Character import Character
-class mage(Character):
+class Mage(Character):
     def attack(self,other_character):
         boosted_power=self.attack_power*1.5
         damage=max(boosted_power-other_character.defense,0)

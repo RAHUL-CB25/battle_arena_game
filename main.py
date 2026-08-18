@@ -1,11 +1,11 @@
-from warrior import warrior
-from archer import archer
-from mage import mage
+from warrior import Warrior
+from archer import Archer
+from mage import Mage
 
 def main():
-    thor=warrior(name='Thor',health=120,attack_power=25,defense=10)
-    merlin=mage(name='Merlin',health=80,attack_power=35,defense=5)
-    robin=archer(name='Robin',health=100,attack_power=20,defense=8)
+    thor=Warrior(name='Thor',health=120,attack_power=25,defense=10)
+    merlin=Mage(name='Merlin',health=80,attack_power=35,defense=5)
+    robin=Archer(name='Robin',health=100,attack_power=20,defense=8)
 
     print(" ***Task 1: Characters Created*** ")
     print(thor)
@@ -32,8 +32,8 @@ def main():
     
     print("\n ***Task 3: Battle Time**")
     print(f"\n{thor.name} VS {merlin.name}: Fight to the death! ")
-    thor=warrior(name='Thor',health=120,attack_power=25,defense=10)
-    merlin=mage(name='Merlin',health=80,attack_power=35,defense=5)
+    thor=Warrior(name='Thor',health=120,attack_power=25,defense=10)
+    merlin=Mage(name='Merlin',health=80,attack_power=35,defense=5)
     while thor.is_alive() and merlin.is_alive():
         thor.attack(merlin)
         if not merlin.is_alive():
